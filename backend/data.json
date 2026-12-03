@@ -1,0 +1,47 @@
+[
+  {
+    "id": "prob-two-sum",
+    "title": "Two Sum",
+    "topic": "Arrays & Hashing",
+    "difficulty": "Easy",
+    "notes": "Use a single-pass HashMap storing value -> index. Check if (target - nums[i]) exists before inserting nums[i]. Time: O(n), Space: O(n).",
+    "needsRevision": false,
+    "createdAt": "2026-11-28T10:00:00.000Z"
+  },
+  {
+    "id": "prob-lru-cache",
+    "title": "LRU Cache",
+    "topic": "Design & Linked List",
+    "difficulty": "Medium",
+    "notes": "Combine a HashMap (key -> node) with a Doubly Linked List (dummy head/tail). Move accessed/updated nodes to head; evict tail.prev on capacity overflow. O(1) get and put.",
+    "needsRevision": true,
+    "createdAt": "2026-11-29T14:30:00.000Z"
+  },
+  {
+    "id": "prob-merge-intervals",
+    "title": "Merge Intervals",
+    "topic": "Intervals & Sorting",
+    "difficulty": "Medium",
+    "notes": "Sort intervals by start time ascending. Iterate and merge if current.start <= lastMerged.end using Math.max(lastMerged.end, current.end). Time: O(n log n).",
+    "needsRevision": false,
+    "createdAt": "2026-11-30T09:15:00.000Z"
+  },
+  {
+    "id": "prob-word-ladder",
+    "title": "Word Ladder",
+    "topic": "Graphs & BFS",
+    "difficulty": "Hard",
+    "notes": "Model words as unweighted graph nodes; run BFS from beginWord using a Set for O(1) lookup and character substitution ('a'-'z') at each index. Remove visited words immediately to avoid cycles.",
+    "needsRevision": true,
+    "createdAt": "2026-12-01T18:45:00.000Z"
+  },
+  {
+    "id": "prob-bt-level-order",
+    "title": "Binary Tree Level Order Traversal",
+    "topic": "Trees & BFS",
+    "difficulty": "Medium",
+    "notes": "Standard BFS with a queue. Snapshot queue.length at the start of each level loop so nodes are grouped cleanly per depth. Time: O(n), Space: O(w).",
+    "needsRevision": true,
+    "createdAt": "2026-12-02T11:20:00.000Z"
+  }
+]
