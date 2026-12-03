@@ -2,6 +2,11 @@
 
 SkillSprint is a full-stack coding interview and Data Structures & Algorithms (DSA) revision tracker. It helps developers log solved problems, store key algorithmic intuition and complexity notes, track difficulty breakdowns, and manage a spaced-repetition revision queue without requiring an external database.
 
+## Live Deployments
+
+- **Live Frontend (Vercel):** [https://skillsprint-drab.vercel.app](https://skillsprint-drab.vercel.app)
+- **Live Backend (Render):** [https://skillsprint-fyv5.onrender.com](https://skillsprint-fyv5.onrender.com)
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite 6, Tailwind CSS 3, `lucide-react`
